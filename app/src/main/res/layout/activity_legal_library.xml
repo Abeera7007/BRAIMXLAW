@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="22dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="BRAIMXLAW"
+            android:textColor="@color/orange"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:letterSpacing="0.12" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="32dp"
+            android:text="Legal Library"
+            android:textColor="@color/primary_text"
+            android:textSize="30sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Explore your rights and understand the laws that may protect you."
+            android:textColor="@color/secondary_text"
+            android:textSize="15sp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="30dp"
+            android:text="EXPLORE LEGAL TOPICS"
+            android:textColor="@color/lime"
+            android:textSize="12sp"
+            android:textStyle="bold"
+            android:letterSpacing="0.12" />
+
+        <Button
+            android:id="@+id/btnDomesticViolence"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:backgroundTint="@color/surface"
+            android:text="Domestic Violence &amp; Abuse"
+            android:textColor="@color/primary_text" />
+
+        <Button
+            android:id="@+id/btnWomenRights"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:backgroundTint="@color/surface"
+            android:text="Women's Rights &amp; Harassment"
+            android:textColor="@color/primary_text" />
+
+        <Button
+            android:id="@+id/btnCybercrime"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:backgroundTint="@color/surface"
+            android:text="Cybercrime &amp; Online Abuse"
+            android:textColor="@color/primary_text" />
+
+        <Button
+            android:id="@+id/btnChildProtection"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:backgroundTint="@color/surface"
+            android:text="Child Protection"
+            android:textColor="@color/primary_text" />
+
+        <Button
+            android:id="@+id/btnFamilyRights"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:backgroundTint="@color/surface"
+            android:text="Marriage &amp; Family Rights"
+            android:textColor="@color/primary_text" />
+
+        <Button
+            android:id="@+id/btnWorkplaceRights"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:backgroundTint="@color/surface"
+            android:text="Workplace Rights"
+            android:textColor="@color/primary_text" />
+
+        <Button
+            android:id="@+id/btnTrafficking"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:backgroundTint="@color/surface"
+            android:text="Human Trafficking &amp; Forced Marriage"
+            android:textColor="@color/primary_text" />
+
+        <Button
+            android:id="@+id/btnEducationRights"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:backgroundTint="@color/surface"
+            android:text="Education Rights &amp; Bullying"
+            android:textColor="@color/primary_text" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="28dp"
+            android:gravity="center"
+            android:text="Legal information for awareness and education."
+            android:textColor="@color/secondary_text"
+            android:textSize="12sp" />
+
+    </LinearLayout>
+</ScrollView>
