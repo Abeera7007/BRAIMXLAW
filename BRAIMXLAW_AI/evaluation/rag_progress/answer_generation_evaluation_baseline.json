@@ -1,0 +1,322 @@
+[
+  {
+    "id": 1,
+    "language": "English",
+    "question": "Can a complainant directly submit a formal complaint to an Inquiry Committee member?",
+    "expected_section": "Schedule",
+    "expected_fact": "A formal complaint may be submitted directly to any Inquiry Committee member.",
+    "answer": "Yes, a complainant can directly submit a formal complaint to any member of the Inquiry Committee. According to the legal text, the complainant may make a formal complaint directly to any member of the Inquiry Committee, and the committee member is obligated to initiate the investigation process. The supervisor must facilitate the inquiry and ensure no obstruction occurs. This right is explicitly stated in the provisions related to the Inquiry Committee's responsibilities.",
+    "retrieved_sections": [
+      "Schedule",
+      "8",
+      "3",
+      "4",
+      "4"
+    ],
+    "top_retrieved_chunk": "Schedule_5"
+  },
+  {
+    "id": 2,
+    "language": "Urdu",
+    "question": "کیا شکایت کنندہ براہ راست انکوائری کمیٹی کے کسی رکن کو شکایت دے سکتی ہے؟",
+    "expected_section": "Schedule",
+    "expected_fact": "براہ راست انکوائری کمیٹی کے کسی رکن کو باضابطہ شکایت دی جا سکتی ہے۔",
+    "answer": "ہاں، شکایت کنندہ براہ راست انکوائری کمیٹی کے کسی رکن کو شکایت دے سکتی ہے۔ انکوائری کمیٹی کے رکن کو شکایت دینے کے بعد، وہ رکن ملزم کو الزامات سے آگاہ کرنے کے لیے ایک انکوائری کمیٹی بنانے کے ذریعے عمل کرے گا۔ شکایت کنندہ کو اس کے ذریعے فوری طور پر رجوع کرنا ہوگا۔",
+    "retrieved_sections": [
+      "Schedule",
+      "8",
+      "Schedule",
+      "Schedule",
+      "4"
+    ],
+    "top_retrieved_chunk": "Schedule_5"
+  },
+  {
+    "id": 3,
+    "language": "English",
+    "question": "How many days does the Inquiry Committee have to communicate charges?",
+    "expected_section": "4",
+    "expected_fact": "Three days after receiving a written complaint.",
+    "answer": "تحریری شکایت موصول ہونے کے تین دن کے اندر انکوائری کمیٹی ملزم کو الزامات سے آگاہ کرے گی۔",
+    "retrieved_sections": [
+      "4",
+      "8",
+      "4",
+      "3",
+      "Schedule"
+    ],
+    "top_retrieved_chunk": "4_subsection_1"
+  },
+  {
+    "id": 4,
+    "language": "Urdu",
+    "question": "انکوائری کمیٹی کتنے دن میں ملزم کو الزامات سے آگاہ کرتی ہے؟",
+    "expected_section": "4",
+    "expected_fact": "تحریری شکایت موصول ہونے کے بعد تین دن۔",
+    "answer": "تحریری شکایت موصول ہونے کے تین دن کے اندر انکوائری کمیٹی ملزم کو الزامات سے آگاہ کرے گی۔",
+    "retrieved_sections": [
+      "4",
+      "8",
+      "4",
+      "4",
+      "3"
+    ],
+    "top_retrieved_chunk": "4_subsection_1"
+  },
+  {
+    "id": 5,
+    "language": "English",
+    "question": "How many days does the accused have to submit a written defence?",
+    "expected_section": "4",
+    "expected_fact": "Seven days after the charges are communicated.",
+    "answer": "The accused has **seven days** from the date the charges are communicated to him to submit a written defence. If he fails to do so without reasonable cause, the Inquiry Committee shall proceed ex-parte. This is as per Section 4(1)(b) of the relevant Act.",
+    "retrieved_sections": [
+      "8",
+      "4",
+      "6",
+      "4",
+      "Schedule"
+    ],
+    "top_retrieved_chunk": "8_1"
+  },
+  {
+    "id": 6,
+    "language": "Urdu",
+    "question": "ملزم کو تحریری دفاع جمع کروانے کے لیے کتنے دن ملتے ہیں؟",
+    "expected_section": "4",
+    "expected_fact": "الزامات بتائے جانے کے بعد سات دن۔",
+    "answer": "ملزم کو تحریری دفاع جمع کروانے کے لیے سات دن ملتے ہیں۔ انکوائری کمیٹی نے الزامات کو ملزم کو جاری کرنے کے بعد، اسے سات دن کے اندر تحریری دفاع جمع کروانے کا حوالہ دیتا ہے۔ اگر وہ معقول عذر کے بغیر دفاع نہ دے تو کمیٹی خود بخود فیصلہ کر سکتی ہے۔",
+    "retrieved_sections": [
+      "4",
+      "8",
+      "6",
+      "9",
+      "4"
+    ],
+    "top_retrieved_chunk": "4_subsection_1"
+  },
+  {
+    "id": 7,
+    "language": "English",
+    "question": "Can a complainant choose the Ombudsperson instead of the Inquiry Committee?",
+    "expected_section": "8",
+    "expected_fact": "The complainant may choose either route.",
+    "answer": "Yes, a complainant can choose the Ombudsperson instead of the Inquiry Committee. As per Section 8(1), any complainant has the option to prefer a complaint either to the Ombudsperson or to the Inquiry Committee. The choice is entirely at the complainant's discretion.",
+    "retrieved_sections": [
+      "8",
+      "5",
+      "2",
+      "Schedule",
+      "Schedule"
+    ],
+    "top_retrieved_chunk": "8_1"
+  },
+  {
+    "id": 8,
+    "language": "Urdu",
+    "question": "کیا شکایت کنندہ انکوائری کمیٹی کے بجائے محتسب کے پاس شکایت کر سکتی ہے؟",
+    "expected_section": "8",
+    "expected_fact": "شکایت کنندہ دونوں میں سے کسی ایک راستے کا انتخاب کر سکتی ہے۔",
+    "answer": "شکایت کنندہ انکوائری کمیٹی کے بجائے محتسب کے پاس بھی شکایت کر سکتی ہے۔ دفعہ 8(1) کے مطابق، کسی بھی شکایت کنندہ کو اپنی شکایت محتسب یا انکوائری کمیٹی کے پاس پیش کرنے کا اختیار ہوتا ہے۔ اس لیے شکایت کنندہ دونوں طریقوں سے شکایت دے سکتا ہے۔",
+    "retrieved_sections": [
+      "8",
+      "Schedule",
+      "Schedule",
+      "2",
+      "5"
+    ],
+    "top_retrieved_chunk": "8_1"
+  },
+  {
+    "id": 9,
+    "language": "English",
+    "question": "Within how many days must the Inquiry Committee submit its findings?",
+    "expected_section": "4",
+    "expected_fact": "Within thirty days of initiation of inquiry.",
+    "answer": "The Inquiry Committee must submit its findings and recommendations to the Competent Authority within **thirty days** of the initiation of the inquiry.",
+    "retrieved_sections": [
+      "4",
+      "4",
+      "3",
+      "8",
+      "4"
+    ],
+    "top_retrieved_chunk": "4_subsection_4"
+  },
+  {
+    "id": 10,
+    "language": "Urdu",
+    "question": "انکوائری کمیٹی کو اپنی سفارشات کتنے دن میں جمع کروانی ہوتی ہیں؟",
+    "expected_section": "4",
+    "expected_fact": "انکوائری شروع ہونے کے تیس دن کے اندر۔",
+    "answer": "انکوائری کمیٹی، اپنی تحقیق اور سفارشات کو تین دنوں کے اندر جمع کرتی ہے۔ تحریری شکایت موصول ہونے کے تین دن کے اندر انکوائری کمیٹی ملزم کو الزامات سے آگاہ کرے گی اور اس کے بعد اس کے فیصلے کو تین دنوں میں جمع کروائے گے۔ لیکن سفارشات کو متعلقہ حکامت کو تین دنوں میں جمع کروانے کے لیے تین دن کے اندر جمع کروائے گے۔",
+    "retrieved_sections": [
+      "4",
+      "8",
+      "4",
+      "3",
+      "4"
+    ],
+    "top_retrieved_chunk": "4_subsection_1"
+  },
+  {
+    "id": 11,
+    "language": "English",
+    "question": "Can a complainant directly approach the Ombudsperson?",
+    "expected_section": "8",
+    "expected_fact": "Yes, Section 8 provides this option.",
+    "answer": "Yes, a complainant can directly approach the Ombudsperson. As per Section 8(1) of the Act, any complainant has the option to prefer a complaint either to the Ombudsperson or to the Inquiry Committee. Additionally, the Code of Conduct (Schedule) states that a complainant may make a formal complaint directly to any member of the Inquiry Committee, and the Committee member is obligated to initiate the investigation. Thus, direct approach to the Ombudsperson is permitted and recognized under the law.",
+    "retrieved_sections": [
+      "8",
+      "Schedule",
+      "6",
+      "5",
+      "Schedule"
+    ],
+    "top_retrieved_chunk": "8_1"
+  },
+  {
+    "id": 12,
+    "language": "Urdu",
+    "question": "کیا شکایت کنندہ براہ راست محتسب سے رجوع کر سکتی ہے؟",
+    "expected_section": "8",
+    "expected_fact": "جی ہاں، دفعہ 8 یہ اختیار دیتی ہے۔",
+    "answer": "شکایت کنندہ براہ راست ملزم سے رجوع نہیں کر سکتا، بلکہ اس کا حق ہے کہ وہ محتسب یا تحقیقی کمیٹی کو شکایت دے سکے۔ دفعہ 8(1) کے مطابق، شکایت کنندہ کو اپنی شکایت محتسب یا تحقیقی کمیٹی میں کرنے کا اختیار ہے۔ اس لیے، شکایت کنندہ براہ راست محتسب سے رجوع نہیں کر سکتا، بلکہ اس کا انتخاب ہے کہ وہ تحقیقی کمیٹی یا محتسب کو شکایت دے۔",
+    "retrieved_sections": [
+      "6",
+      "8",
+      "2",
+      "Schedule",
+      "Schedule"
+    ],
+    "top_retrieved_chunk": "6_1"
+  },
+  {
+    "id": 13,
+    "language": "English",
+    "question": "How many days does the accused have to submit a written defence before the Ombudsperson?",
+    "expected_section": "8",
+    "expected_fact": "Five days after receiving written notice.",
+    "answer": "The accused has **five days** to submit a written defence to the Ombudsperson after receiving the written show cause notice. Failure to do so without reasonable cause may result in the Ombudsperson proceeding ex-parte. This is specified in Section 8(2) of the Ombudsperson Act.",
+    "retrieved_sections": [
+      "8",
+      "4",
+      "6",
+      "9",
+      "Schedule"
+    ],
+    "top_retrieved_chunk": "8_1"
+  },
+  {
+    "id": 14,
+    "language": "Urdu",
+    "question": "محتسب کا نوٹس ملنے کے بعد ملزم کتنے دن میں تحریری جواب دے گا؟",
+    "expected_section": "8",
+    "expected_fact": "نوٹس ملنے کے بعد پانچ دن۔",
+    "answer": "محتسب کا نوٹس ملنے کے بعد ملزم کو سات دن میں تحریری جواب دینا ہے۔ اس کے بعد، اگر وہ جواب نہ دے تو محتسب خود بے شکی کے طور پر درجہ بندی کر سکتا ہے۔",
+    "retrieved_sections": [
+      "8",
+      "6",
+      "4",
+      "4",
+      "9"
+    ],
+    "top_retrieved_chunk": "8_1"
+  },
+  {
+    "id": 15,
+    "language": "English",
+    "question": "Can a complainant skip the informal complaint channel?",
+    "expected_section": "Schedule",
+    "expected_fact": "Yes, a formal complaint may be launched at any time.",
+    "answer": "ہاں، شکایت کے مقدمے کو نہیں ضرور انسانی طور پر یا غیر رسمی طریقے سے کیا جانا ہوتا ہے۔ شکایت کے مقدمے کو غیر رسمی طریقے سے کرنے کے بعد بھی، شکایت کے مقدمے کو رسمی طریقے سے بھی کیا جا سکتا ہے۔ دفعہ 4(1)(a) کے مطابق، شکایت کے مقدمے کو رسمی طریقے سے بھی کیا جا سکتا ہے، اور شکایت کے مقدمے کو رسمی طریقے سے بھی کیا جا سکتا ہے۔",
+    "retrieved_sections": [
+      "Schedule",
+      "Schedule",
+      "8",
+      "Schedule",
+      "2"
+    ],
+    "top_retrieved_chunk": "Schedule_5"
+  },
+  {
+    "id": 16,
+    "language": "Urdu",
+    "question": "کیا شکایت کنندہ غیر رسمی شکایت کے مرحلے کو چھوڑ سکتی ہے؟",
+    "expected_section": "Schedule",
+    "expected_fact": "جی ہاں، باضابطہ شکایت کسی بھی وقت کی جا سکتی ہے۔",
+    "answer": "ہاں، شکایت کنندہ غیر رسمی شکایت کے مرحلے کو چھوڑ سکتی ہے۔ اس کے لیے وہ فوری طور پر رسمی شکایت دے سکتی ہے۔ اس بات کا ذکر شکایت کے نصاب میں ہے کہ شکایت کنندہ ضروری نہیں ہے کہ وہ حوالہ دے کر غیر رسمی طریقے سے مسئلہ حل کرے۔ وہ کسی بھی وقت رسمی شکایت دے سکتی ہے، جس کے ذریعے وہ اپنی شکایت کو رسمی طور پر پیش کرسکتی ہے۔",
+    "retrieved_sections": [
+      "Schedule",
+      "Schedule",
+      "8",
+      "4",
+      "6"
+    ],
+    "top_retrieved_chunk": "Schedule_5"
+  },
+  {
+    "id": 17,
+    "language": "English",
+    "question": "Can an Inquiry Committee examine oral or documentary evidence?",
+    "expected_section": "5",
+    "expected_fact": "Yes, it may examine oral or documentary evidence.",
+    "answer": "Yes, an Inquiry Committee can examine both oral and documentary evidence. As per Section 4(1)(c) and Section 4(1)(d), the Committee may examine such oral or documentary evidence in support of the charge or in defense of the accused, and each party shall be entitled to cross-examine the witnesses. This is clearly stated in the procedural guidelines for holding an inquiry.",
+    "retrieved_sections": [
+      "5",
+      "4",
+      "4",
+      "Schedule",
+      "3"
+    ],
+    "top_retrieved_chunk": "5_1"
+  },
+  {
+    "id": 18,
+    "language": "Urdu",
+    "question": "کیا انکوائری کمیٹی زبانی یا دستاویزی ثبوت کا جائزہ لے سکتی ہے؟",
+    "expected_section": "5",
+    "expected_fact": "جی ہاں، کمیٹی دونوں قسم کے ثبوت کا جائزہ لے سکتی ہے۔",
+    "answer": "ہاں، انکوائری کمیٹی زبانی (ورال) اور دستاویزی ثبوت دونوں کا جائزہ لے سکتی ہے۔ دفعہ 5(b) میں کہا گیا ہے کہ کمیٹی کو کسی بھی واقعے کے دستاویزی، آудیو یا ویڈیو ثبوت کی تلاش کرنے کی صلاحیت ہوتی ہے۔ علاوہ ازیں، دفعہ 4(1)(c) میں بتایا گیا ہے کہ کمیٹی کو ایسے مقدمات میں بھی شرکت کرنے کی صلاحیت ہے جہاں ورال یا دستاویزی ثبوت کی تصدیق کی جائے۔",
+    "retrieved_sections": [
+      "5",
+      "Schedule",
+      "4",
+      "4",
+      "Schedule"
+    ],
+    "top_retrieved_chunk": "5_1"
+  },
+  {
+    "id": 19,
+    "language": "English",
+    "question": "What is the general deadline for every workplace harassment complaint to be filed?",
+    "expected_section": "Not established",
+    "expected_fact": "The supplied legal context does not establish a general filing deadline.",
+    "answer": "The retrieved legal context does not specify a general deadline for filing a workplace harassment complaint. While the Inquiry Committee must be constituted within thirty days of the enactment of the Act, there is no mention of a time limit for filing a harassment complaint. Therefore, based on the provided information, the deadline for filing a workplace harassment complaint cannot be determined.",
+    "retrieved_sections": [
+      "Schedule",
+      "Schedule",
+      "Schedule",
+      "3",
+      "Schedule"
+    ],
+    "top_retrieved_chunk": "Schedule_7"
+  },
+  {
+    "id": 20,
+    "language": "Urdu",
+    "question": "کیا ہر ہراسانی کی شکایت درج کروانے کے لیے تیس دن کی عمومی مدت مقرر ہے؟",
+    "expected_section": "Not established",
+    "expected_fact": "فراہم کردہ قانونی متن میں ہر شکایت کے لیے تیس دن کی عمومی مدت مقرر نہیں۔",
+    "answer": "نہیں، ہر ہراسانی کی شکایت کے لیے تیس دن کی مدت مقرر نہیں ہے۔ تحریری شکایت دائر کرنے کے بعد، انکوائری کمیٹی ملزم کو تین دن کے اندر اپنے الزامات سے آگاہ کرتی ہے۔ شکایت کی فوری مدت کے بارے میں کوئی خاص مدت مذکور نہیں ہے۔ تحریری شکایت کے بعد، متعلقہ کمیٹی یا اوبڈسپرسن کی طرف سے تحقیق کی جائے گی۔",
+    "retrieved_sections": [
+      "8",
+      "Schedule",
+      "6",
+      "Schedule",
+      "2"
+    ],
+    "top_retrieved_chunk": "8_1"
+  }
+]
