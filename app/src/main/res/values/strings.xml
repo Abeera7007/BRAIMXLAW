@@ -2,6 +2,7 @@
     <string name="app_name">BRAIMXLAW</string>
 
     <!-- Temporary resources for the original template -->
+    <string name="default_web_client_id">186494635660-g09n91bdr5d3hbsps64s6t3rltk8bea6.apps.googleusercontent.com</string>
     <string name="next">Next</string>
     <string name="previous">Previous</string>
     <string name="lorem_ipsum">Welcome to BRAIMXLAW.</string>
