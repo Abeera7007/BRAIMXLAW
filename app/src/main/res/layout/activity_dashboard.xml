@@ -14,7 +14,7 @@
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="BRAIMXLAW"
+            android:text="@string/app_name"
             android:textColor="@color/orange"
             android:textSize="15sp"
             android:textStyle="bold"
@@ -24,7 +24,7 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="28dp"
-            android:text="Know your rights."
+            android:text="@string/know_your_rights"
             android:textColor="@color/primary_text"
             android:textSize="30sp"
             android:textStyle="bold" />
@@ -33,7 +33,7 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="6dp"
-            android:text="Knowledge is your first step towards justice."
+            android:text="@string/justice_subtitle"
             android:textColor="@color/secondary_text"
             android:textSize="15sp" />
 
@@ -41,7 +41,7 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="30dp"
-            android:text="EXPLORE"
+            android:text="@string/explore"
             android:textColor="@color/lime"
             android:textSize="12sp"
             android:textStyle="bold"
@@ -53,7 +53,7 @@
             android:layout_height="wrap_content"
             android:layout_marginTop="14dp"
             android:backgroundTint="@color/surface"
-            android:text="Legal Library  →"
+            android:text="@string/legal_library"
             android:textColor="@color/primary_text" />
 
         <Button
@@ -62,7 +62,7 @@
             android:layout_height="wrap_content"
             android:layout_marginTop="12dp"
             android:backgroundTint="@color/surface"
-            android:text="AI Legal Assistant  →"
+            android:text="@string/ai_legal_assistant"
             android:textColor="@color/primary_text" />
 
         <Button
@@ -71,7 +71,7 @@
             android:layout_height="wrap_content"
             android:layout_marginTop="12dp"
             android:backgroundTint="@color/surface"
-            android:text="Emergency Help  →"
+            android:text="@string/emergency_help"
             android:textColor="@color/pink" />
 
         <Button
@@ -80,7 +80,7 @@
             android:layout_height="wrap_content"
             android:layout_marginTop="12dp"
             android:backgroundTint="@color/surface"
-            android:text="Complaint Drafting  →"
+            android:text="@string/complaint_drafting"
             android:textColor="@color/primary_text" />
 
         <Button
@@ -89,7 +89,7 @@
             android:layout_height="wrap_content"
             android:layout_marginTop="12dp"
             android:backgroundTint="@color/surface"
-            android:text="My Space  →"
+            android:text="@string/my_space"
             android:textColor="@color/primary_text" />
 
         <TextView
@@ -97,7 +97,7 @@
             android:layout_height="wrap_content"
             android:layout_marginTop="28dp"
             android:gravity="center"
-            android:text="You deserve to know your rights."
+            android:text="@string/dashboard_tagline"
             android:textColor="@color/secondary_text"
             android:textSize="13sp" />
 
