@@ -16,7 +16,8 @@ import androidx.appcompat.app.AppCompatActivity;
 
 import com.google.firebase.auth.FirebaseAuth;
 import com.google.firebase.auth.FirebaseUser;
-
+import androidx.appcompat.app.AppCompatDelegate;
+import androidx.core.os.LocaleListCompat;
 import java.util.ArrayList;
 import java.util.Map;
 
@@ -175,30 +176,39 @@ public class MySpaceActivity extends AppCompatActivity {
                 .show();
     }
 
+
     private void showLanguageSettings() {
 
         String[] languages = {"English", "Urdu"};
 
+        SharedPreferences settings = getSharedPreferences(
+                "BRAIMXLAW_SETTINGS", MODE_PRIVATE);
+
+        String currentLanguage = settings.getString("language", "English");
+
+        int selectedIndex = currentLanguage.equals("Urdu") ? 1 : 0;
+
         new AlertDialog.Builder(this)
                 .setTitle("Choose Language")
-                .setSingleChoiceItems(languages, -1, (dialog, which) -> {
+                .setSingleChoiceItems(languages, selectedIndex, (dialog, which) -> {
 
                     String selected = languages[which];
 
-                    getSharedPreferences("BRAIMXLAW_SETTINGS", MODE_PRIVATE)
-                            .edit()
+                    String languageCode = selected.equals("Urdu") ? "ur" : "en";
+
+                    settings.edit()
                             .putString("language", selected)
                             .apply();
 
-                    Toast.makeText(this,
-                            selected + " preference saved",
-                            Toast.LENGTH_SHORT).show();
+                    AppCompatDelegate.setApplicationLocales(
+                            LocaleListCompat.forLanguageTags(languageCode));
 
                     dialog.dismiss();
                 })
                 .setNegativeButton("Cancel", null)
                 .show();
     }
+
 
     private void showPrivacyInfo() {
 
