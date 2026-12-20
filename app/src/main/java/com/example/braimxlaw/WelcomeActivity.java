@@ -1,13 +1,15 @@
 
 package com.example.braimxlaw;
 
-import android.app.Activity;
 import android.content.Intent;
 import android.os.Bundle;
 import android.os.CancellationSignal;
 import android.widget.Button;
 import android.widget.Toast;
 
+import androidx.appcompat.app.AppCompatActivity;
+import androidx.appcompat.app.AppCompatDelegate;
+import androidx.core.os.LocaleListCompat;
 import androidx.credentials.Credential;
 import androidx.credentials.CredentialManager;
 import androidx.credentials.CredentialManagerCallback;
@@ -19,15 +21,13 @@ import androidx.core.content.ContextCompat;
 
 import com.google.android.libraries.identity.googleid.GetGoogleIdOption;
 import com.google.android.libraries.identity.googleid.GoogleIdTokenCredential;
-import com.google.android.libraries.identity.googleid.GoogleIdTokenParsingException;
-
 import com.google.firebase.auth.AuthCredential;
 import com.google.firebase.auth.FirebaseAuth;
 import com.google.firebase.auth.GoogleAuthProvider;
 
 import java.util.concurrent.Executor;
 
-public class WelcomeActivity extends Activity {
+public class WelcomeActivity extends AppCompatActivity {
 
     private CredentialManager credentialManager;
     private FirebaseAuth firebaseAuth;
@@ -45,17 +45,25 @@ public class WelcomeActivity extends Activity {
         Button guest = findViewById(R.id.btnGuest);
         Button login = findViewById(R.id.btnLogin);
 
-        english.setOnClickListener(v ->
-                Toast.makeText(this, "English selected",
-                        Toast.LENGTH_SHORT).show());
+        english.setOnClickListener(v -> changeLanguage("en"));
 
-        urdu.setOnClickListener(v ->
-                Toast.makeText(this, "Urdu support coming soon",
-                        Toast.LENGTH_SHORT).show());
+        urdu.setOnClickListener(v -> changeLanguage("ur"));
 
         guest.setOnClickListener(v -> openDashboard());
 
         login.setOnClickListener(v -> signInWithGoogle());
+    }
+
+    private void changeLanguage(String languageCode) {
+
+        getSharedPreferences("BRAIMXLAW_SETTINGS", MODE_PRIVATE)
+                .edit()
+                .putString("language", languageCode.equals("ur") ? "Urdu" : "English")
+                .apply();
+
+        AppCompatDelegate.setApplicationLocales(
+                LocaleListCompat.forLanguageTags(languageCode)
+        );
     }
 
     private void signInWithGoogle() {
@@ -114,10 +122,10 @@ public class WelcomeActivity extends Activity {
                 firebaseAuthWithGoogle(googleCredential.getIdToken());
 
             } catch (Exception e) {
-            Toast.makeText(this,
-                    "Unable to read Google account: " + e.getMessage(),
-                    Toast.LENGTH_LONG).show();
-        }
+                Toast.makeText(this,
+                        "Unable to read Google account: " + e.getMessage(),
+                        Toast.LENGTH_LONG).show();
+            }
 
         } else {
             Toast.makeText(this,
