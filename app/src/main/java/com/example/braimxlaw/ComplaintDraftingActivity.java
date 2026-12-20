@@ -1,6 +1,7 @@
 
-package com.example.braimxlaw;
+        package com.example.braimxlaw;
 
+import android.content.Intent;
 import android.content.ClipData;
 import android.content.ClipboardManager;
 import android.content.Context;
@@ -58,7 +59,6 @@ public class ComplaintDraftingActivity extends AppCompatActivity {
         category.setAdapter(adapter);
 
         generate.setOnClickListener(v -> generateComplaint());
-
         back.setOnClickListener(v -> finish());
     }
 
@@ -80,11 +80,9 @@ public class ComplaintDraftingActivity extends AppCompatActivity {
         }
 
         if (category.getSelectedItemPosition() == 0) {
-            Toast.makeText(
-                    this,
+            Toast.makeText(this,
                     "Please select a complaint category",
-                    Toast.LENGTH_SHORT
-            ).show();
+                    Toast.LENGTH_SHORT).show();
             return;
         }
 
@@ -122,10 +120,12 @@ public class ComplaintDraftingActivity extends AppCompatActivity {
                 .setTitle("Your Complaint Draft")
                 .setMessage(draft)
                 .setPositiveButton("Copy Draft", null)
+                .setNeutralButton("Share Draft", null)
                 .setNegativeButton("Close", null)
                 .create();
 
         dialog.setOnShowListener(d -> {
+
             dialog.getButton(AlertDialog.BUTTON_POSITIVE)
                     .setOnClickListener(v -> {
 
@@ -141,11 +141,24 @@ public class ComplaintDraftingActivity extends AppCompatActivity {
 
                         clipboard.setPrimaryClip(clip);
 
-                        Toast.makeText(
-                                this,
+                        Toast.makeText(this,
                                 "Complaint copied successfully",
-                                Toast.LENGTH_SHORT
-                        ).show();
+                                Toast.LENGTH_SHORT).show();
+                    });
+
+            dialog.getButton(AlertDialog.BUTTON_NEUTRAL)
+                    .setOnClickListener(v -> {
+
+                        Intent shareIntent = new Intent(Intent.ACTION_SEND);
+                        shareIntent.setType("text/plain");
+                        shareIntent.putExtra(Intent.EXTRA_SUBJECT,
+                                "Complaint Draft");
+                        shareIntent.putExtra(Intent.EXTRA_TEXT, draft);
+
+                        startActivity(Intent.createChooser(
+                                shareIntent,
+                                "Share Complaint Draft"
+                        ));
                     });
         });
 
