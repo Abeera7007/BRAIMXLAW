@@ -3,7 +3,8 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:background="@color/background"
-    android:fillViewport="true">
+    android:fillViewport="true"
+    android:layoutDirection="locale">
 
     <LinearLayout
         android:layout_width="match_parent"
@@ -11,6 +12,7 @@
         android:orientation="vertical"
         android:padding="22dp">
 
+        <!-- App Branding -->
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
@@ -19,31 +21,37 @@
             android:textStyle="bold"
             android:textSize="15sp" />
 
+        <!-- Page Heading -->
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="28dp"
-            android:text="Emergency Help"
+            android:text="@string/emergency_page_title"
             android:textColor="@color/primary_text"
             android:textSize="30sp"
-            android:textStyle="bold" />
+            android:textStyle="bold"
+            android:textDirection="locale" />
 
+        <!-- Subtitle -->
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="8dp"
-            android:text="Help is available. Choose the support you need."
+            android:text="@string/emergency_page_subtitle"
             android:textColor="@color/secondary_text"
-            android:textSize="15sp" />
+            android:textSize="15sp"
+            android:textDirection="locale" />
 
+        <!-- Emergency Contacts -->
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="28dp"
-            android:text="EMERGENCY CONTACTS"
+            android:text="@string/emergency_contacts_heading"
             android:textColor="@color/lime"
             android:textStyle="bold"
-            android:textSize="12sp" />
+            android:textSize="12sp"
+            android:textDirection="locale" />
 
         <Button
             android:id="@+id/btnPolice"
@@ -51,8 +59,9 @@
             android:layout_height="wrap_content"
             android:layout_marginTop="14dp"
             android:backgroundTint="@color/surface"
-            android:text="Police Emergency — 15"
-            android:textColor="@color/pink" />
+            android:text="@string/police_emergency"
+            android:textColor="@color/pink"
+            android:textAllCaps="false" />
 
         <Button
             android:id="@+id/btnRescue"
@@ -60,17 +69,20 @@
             android:layout_height="wrap_content"
             android:layout_marginTop="12dp"
             android:backgroundTint="@color/surface"
-            android:text="Rescue / Ambulance — 1122"
-            android:textColor="@color/primary_text" />
+            android:text="@string/rescue_ambulance"
+            android:textColor="@color/primary_text"
+            android:textAllCaps="false" />
 
+        <!-- Cybercrime -->
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="28dp"
-            android:text="REPORT CYBERCRIME"
+            android:text="@string/report_cybercrime_heading"
             android:textColor="@color/lime"
             android:textStyle="bold"
-            android:textSize="12sp" />
+            android:textSize="12sp"
+            android:textDirection="locale" />
 
         <Button
             android:id="@+id/btnCybercrime"
@@ -78,17 +90,20 @@
             android:layout_height="wrap_content"
             android:layout_marginTop="14dp"
             android:backgroundTint="@color/surface"
-            android:text="Cybercrime Help — NCCIA 1799"
-            android:textColor="@color/primary_text" />
+            android:text="@string/cybercrime_help_button"
+            android:textColor="@color/primary_text"
+            android:textAllCaps="false" />
 
+        <!-- Personal Safety -->
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="28dp"
-            android:text="PERSONAL SAFETY"
+            android:text="@string/personal_safety_heading"
             android:textColor="@color/lime"
             android:textStyle="bold"
-            android:textSize="12sp" />
+            android:textSize="12sp"
+            android:textDirection="locale" />
 
         <Button
             android:id="@+id/btnSafety"
@@ -96,24 +111,30 @@
             android:layout_height="wrap_content"
             android:layout_marginTop="14dp"
             android:backgroundTint="@color/surface"
-            android:text="View Immediate Safety Tips"
-            android:textColor="@color/primary_text" />
+            android:text="@string/view_safety_tips"
+            android:textColor="@color/primary_text"
+            android:textAllCaps="false" />
 
+        <!-- Back Button -->
         <Button
             android:id="@+id/btnEmergencyBack"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="28dp"
-            android:text="← Back to Dashboard" />
+            android:text="@string/back_dashboard"
+            android:textAllCaps="false" />
 
+        <!-- Footer -->
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="18dp"
             android:gravity="center"
-            android:text="If you are in immediate danger, contact emergency services."
+            android:text="@string/emergency_footer"
             android:textColor="@color/secondary_text"
-            android:textSize="12sp" />
+            android:textSize="12sp"
+            android:textDirection="locale" />
 
     </LinearLayout>
+
 </ScrollView>
