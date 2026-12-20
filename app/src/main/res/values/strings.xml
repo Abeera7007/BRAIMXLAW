@@ -83,4 +83,37 @@
     <string name="info_trafficking">Human trafficking can involve recruitment, transportation or exploitation through force, fraud or coercion. Forced marriage involves marriage without free and valid consent.\n\nSafety guidance:\n• Do not ignore threats, coercion or exploitation.\n• Contact a trusted person or relevant protection organisation.\n• Keep identity and travel documents safe if possible.\n• Seek professional help if you are being threatened or controlled.</string>
 
     <string name="info_education">Education is an important right. Students should be able to learn in an environment free from violence, harassment and discrimination.\n\nIf bullying or harassment occurs:\n• Record what happened and when.\n• Tell a trusted teacher, guardian or school authority.\n• Report serious threats or abuse to the appropriate authority.\n• Seek support if the situation affects your safety.</string>
+
+    <!-- Emergency Help -->
+    <string name="cybercrime_reporting_title">Cybercrime Reporting</string>
+    <string name="cybercrime_reporting_info">NCCIA Helpline: 1799
+
+You can report online harassment, blackmail, hacking and other cybercrime.
+
+Preserve screenshots, profile links, usernames and transaction records.</string>
+
+    <string name="call_1799">Call 1799</string>
+    <string name="open_complaint_portal">Open Complaint Portal</string>
+    <string name="immediate_safety_title">Immediate Safety Tips</string>
+    <string name="immediate_safety_info">• Move to a safer place if possible.
+
+• Contact someone you trust.
+
+• Avoid confronting a threatening person.
+
+• Keep important evidence and documents safe.
+
+• If you are in immediate physical danger, contact Police 15.</string>
+
+    <!-- Emergency Help Screen -->
+    <string name="emergency_page_title">Emergency Help</string>
+    <string name="emergency_page_subtitle">Help is available. Choose the support you need.</string>
+    <string name="emergency_contacts_heading">EMERGENCY CONTACTS</string>
+    <string name="police_emergency">Police Emergency — 15</string>
+    <string name="rescue_ambulance">Rescue / Ambulance — 1122</string>
+    <string name="report_cybercrime_heading">REPORT CYBERCRIME</string>
+    <string name="cybercrime_help_button">Cybercrime Help — NCCIA 1799</string>
+    <string name="personal_safety_heading">PERSONAL SAFETY</string>
+    <string name="view_safety_tips">View Immediate Safety Tips</string>
+    <string name="emergency_footer">If you are in immediate danger, contact emergency services.</string>
 </resources>
