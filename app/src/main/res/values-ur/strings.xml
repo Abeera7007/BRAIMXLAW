@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="app_name">برا ئم ایکس لاء</string>
+
+    <string name="next">اگلا</string>
+    <string name="previous">پچھلا</string>
+    <string name="back">واپس</string>
+    <string name="cancel">منسوخ کریں</string>
+    <string name="close">بند کریں</string>
+    <string name="save">محفوظ کریں</string>
+    <string name="delete">حذف کریں</string>
+    <string name="settings">ترتیبات</string>
+    <string name="welcome">برا ئم ایکس لاء میں خوش آمدید</string>
+
+    <string name="my_space">میری جگہ</string>
+    <string name="personal_corner">آپ کی ذاتی جگہ</string>
+    <string name="saved_drafts">میرے محفوظ شدہ مسودے</string>
+    <string name="language_settings">زبان کی ترتیبات</string>
+    <string name="privacy_safety">رازداری اور تحفظ</string>
+    <string name="logout">لاگ آؤٹ</string>
+    <string name="back_dashboard">ڈیش بورڈ پر واپس جائیں</string>
+    <string name="choose_language">زبان منتخب کریں</string>
+    <string name="english">انگریزی</string>
+    <string name="urdu">اردو</string>
+
+    <string name="legal_library">قانونی لائبریری</string>
+    <string name="ai_assistant">اے آئی معاون</string>
+    <string name="emergency_help">ہنگامی مدد</string>
+    <string name="complaint_drafting">شکایت کا مسودہ</string>
+    <string name="lorem_ipsum">Welcome to BRAIMXLAW.</string>
+    <string name="action_settings">Settings</string>
+    <string name="first_fragment_label">First Fragment</string>
+    <string name="second_fragment_label">Second Fragment</string>
+</resources>
