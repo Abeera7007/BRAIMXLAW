@@ -14,26 +14,29 @@ public class DashboardActivity extends AppCompatActivity {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_dashboard);
 
-        // Legal Library button
         Button legalLibrary = findViewById(R.id.btnLegalLibrary);
+        Button aiAssistant = findViewById(R.id.btnAiAssistant);
+        Button emergency = findViewById(R.id.btnEmergency);
 
         legalLibrary.setOnClickListener(v -> {
-            Intent intent = new Intent(
+            startActivity(new Intent(
                     DashboardActivity.this,
                     LegalLibraryActivity.class
-            );
-            startActivity(intent);
+            ));
         });
 
-        // AI Assistant button
-        Button aiAssistant = findViewById(R.id.btnAiAssistant);
-
         aiAssistant.setOnClickListener(v -> {
-            Intent intent = new Intent(
+            startActivity(new Intent(
                     DashboardActivity.this,
                     ChatActivity.class
-            );
-            startActivity(intent);
+            ));
+        });
+
+        emergency.setOnClickListener(v -> {
+            startActivity(new Intent(
+                    DashboardActivity.this,
+                    EmergencyHelpActivity.class
+            ));
         });
     }
 }
