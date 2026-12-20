@@ -43,4 +43,11 @@
     <string name="explore">EXPLORE</string>
     <string name="dashboard_tagline">You deserve to know your rights.</string>
     <string name="ai_legal_assistant">AI Legal Assistant</string>
+    <string name="welcome_heading">Your rights.\nYour voice.\nYour way.</string>
+    <string name="welcome_subtitle">Understand your rights and discover the support available to you.</string>
+    <string name="continue_guest">Continue as Guest</string>
+    <string name="login_create_account">Login / Create Account</string>
+    <string name="important_notice">IMPORTANT NOTICE</string>
+    <string name="welcome_disclaimer">BRAIMXLAW provides general legal information and support navigation. It is not a law firm and does not replace qualified legal advice. AI-generated information may be incomplete. Always verify important matters through official sources or qualified professionals.</string>
+    <string name="emergency_help_label">! Emergency Help</string>
 </resources>
