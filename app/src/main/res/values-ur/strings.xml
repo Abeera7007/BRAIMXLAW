@@ -37,4 +37,11 @@
     <string name="explore">دریافت کریں</string>
     <string name="dashboard_tagline">آپ اپنے حقوق جاننے کے مستحق ہیں۔</string>
     <string name="ai_legal_assistant">مصنوعی ذہانت پر مبنی قانونی معاون</string>
+    <string name="welcome_heading">آپ کے حقوق۔\nآپ کی آواز۔\nآپ کا راستہ۔</string>
+    <string name="welcome_subtitle">اپنے حقوق کو سمجھیں اور اپنے لیے دستیاب مدد کے بارے میں جانیں۔</string>
+    <string name="continue_guest">مہمان کے طور پر جاری رکھیں</string>
+    <string name="login_create_account">لاگ اِن / اکاؤنٹ بنائیں</string>
+    <string name="important_notice">اہم اطلاع</string>
+    <string name="welcome_disclaimer">BRAIMXLAW عمومی قانونی معلومات اور رہنمائی فراہم کرتا ہے۔ یہ کوئی قانونی ادارہ نہیں ہے اور مستند قانونی مشورے کا متبادل نہیں ہے۔ مصنوعی ذہانت سے تیار کردہ معلومات نامکمل ہو سکتی ہیں۔ اہم معاملات کی تصدیق ہمیشہ سرکاری ذرائع یا مستند ماہرین سے کریں۔</string>
+    <string name="emergency_help_label">!   ہنگامی مدد</string>
 </resources>
