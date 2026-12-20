@@ -1,4 +1,3 @@
-
 package com.example.braimxlaw;
 
 import android.content.Intent;
@@ -28,36 +27,23 @@ public class EmergencyHelpActivity extends AppCompatActivity {
 
         cybercrime.setOnClickListener(v ->
                 new AlertDialog.Builder(this)
-                        .setTitle("Cybercrime Reporting")
-                        .setMessage(
-                                "NCCIA Helpline: 1799\n\n" +
-                                        "You can report online harassment, " +
-                                        "blackmail, hacking and other cybercrime.\n\n" +
-                                        "Preserve screenshots, profile links, " +
-                                        "usernames and transaction records."
-                        )
-                        .setPositiveButton("Call 1799",
+                        .setTitle(R.string.cybercrime_reporting_title)
+                        .setMessage(R.string.cybercrime_reporting_info)
+                        .setPositiveButton(R.string.call_1799,
                                 (dialog, which) -> dialNumber("1799"))
-                        .setNeutralButton("Open Complaint Portal",
+                        .setNeutralButton(R.string.open_complaint_portal,
                                 (dialog, which) -> openWebsite(
                                         "https://complaint.nccia.gov.pk/"
                                 ))
-                        .setNegativeButton("Close", null)
+                        .setNegativeButton(R.string.close, null)
                         .show()
         );
 
         safety.setOnClickListener(v ->
                 new AlertDialog.Builder(this)
-                        .setTitle("Immediate Safety Tips")
-                        .setMessage(
-                                "• Move to a safer place if possible.\n\n" +
-                                        "• Contact someone you trust.\n\n" +
-                                        "• Avoid confronting a threatening person.\n\n" +
-                                        "• Keep important evidence and documents safe.\n\n" +
-                                        "• If you are in immediate physical danger, " +
-                                        "contact Police 15."
-                        )
-                        .setPositiveButton("Got it", null)
+                        .setTitle(R.string.immediate_safety_title)
+                        .setMessage(R.string.immediate_safety_info)
+                        .setPositiveButton(R.string.got_it, null)
                         .show()
         );
 
@@ -73,7 +59,10 @@ public class EmergencyHelpActivity extends AppCompatActivity {
     }
 
     private void openWebsite(String url) {
-        Intent intent = new Intent(Intent.ACTION_VIEW, Uri.parse(url));
+        Intent intent = new Intent(
+                Intent.ACTION_VIEW,
+                Uri.parse(url)
+        );
         startActivity(intent);
     }
 }
