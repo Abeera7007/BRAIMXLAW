@@ -43,6 +43,11 @@
         <activity
             android:name=".EmergencyHelpActivity"
             android:exported="false" />
+        <activity
+            android:name=".ComplaintDraftingActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+
     </application>
 
 </manifest>

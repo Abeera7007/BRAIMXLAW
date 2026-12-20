@@ -13,7 +13,7 @@ public class DashboardActivity extends AppCompatActivity {
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_dashboard);
-
+        Button complaint = findViewById(R.id.btnComplaint);
         Button legalLibrary = findViewById(R.id.btnLegalLibrary);
         Button aiAssistant = findViewById(R.id.btnAiAssistant);
         Button emergency = findViewById(R.id.btnEmergency);
@@ -36,6 +36,12 @@ public class DashboardActivity extends AppCompatActivity {
             startActivity(new Intent(
                     DashboardActivity.this,
                     EmergencyHelpActivity.class
+            ));
+        });
+        complaint.setOnClickListener(v -> {
+            startActivity(new Intent(
+                    DashboardActivity.this,
+                    ComplaintDraftingActivity.class
             ));
         });
     }
