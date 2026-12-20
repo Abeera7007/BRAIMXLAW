@@ -6,7 +6,6 @@
     <string name="next">اگلا</string>
     <string name="previous">پچھلا</string>
     <string name="back">واپس</string>
-    <string name="cancel">منسوخ کریں</string>
     <string name="close">بند کریں</string>
     <string name="save">محفوظ کریں</string>
     <string name="delete">حذف کریں</string>
@@ -44,6 +43,7 @@
     <string name="important_notice">اہم اطلاع</string>
     <string name="welcome_disclaimer">BRAIMXLAW عمومی قانونی معلومات اور رہنمائی فراہم کرتا ہے۔ یہ کوئی قانونی ادارہ نہیں ہے اور مستند قانونی مشورے کا متبادل نہیں ہے۔ مصنوعی ذہانت سے تیار کردہ معلومات نامکمل ہو سکتی ہیں۔ اہم معاملات کی تصدیق ہمیشہ سرکاری ذرائع یا مستند ماہرین سے کریں۔</string>
     <string name="emergency_help_label">!   ہنگامی مدد</string>
+
     <!-- Legal Library screen -->
     <string name="legal_library_title">قانونی معلومات</string>
     <string name="legal_library_subtitle">اپنے حقوق جانیں اور ان قوانین کو سمجھیں جو آپ کا تحفظ کر سکتے ہیں۔</string>
@@ -63,41 +63,21 @@
 
     <!-- Legal topic information -->
     <string name="info_domestic">گھریلو تشدد میں جسمانی نقصان، دھمکیاں، جذباتی بدسلوکی، خوف زدہ کرنا اور قابو میں رکھنے کی کوشش شامل ہو سکتی ہے۔\n\nاگر آپ بدسلوکی کا سامنا کر رہی ہیں:\n• اپنی فوری حفاظت کو ترجیح دیں۔\n• کسی قابلِ اعتماد شخص سے رابطہ کریں۔\n• اگر محفوظ ہو تو واقعات کا ریکارڈ رکھیں۔\n• مقامی تحفظ کی خدمات یا مستند وکیل سے مدد لیں۔\n\nتحفظ کے طریقے آپ کے علاقے اور حالات کے مطابق مختلف ہو سکتے ہیں۔</string>
-
     <string name="info_women">خواتین کو ہراسانی اور امتیازی سلوک کے خلاف قانونی تحفظ حاصل ہے۔\n\nاہم معلومات:\n• کام کی جگہ پر ہراسانی کی شکایت متعلقہ ادارے اور قانونی طریقہ کار کے ذریعے کی جا سکتی ہے۔\n• محفوظ ہو تو پیغامات، ای میلز اور دیگر ثبوت محفوظ رکھیں۔\n• متعلقہ حکام یا وکیل سے رہنمائی حاصل کریں۔\n• آپ کو ہراسانی کے بارے میں خاموش رہنے پر مجبور نہیں کیا جانا چاہیے۔</string>
-
     <string name="info_cybercrime">آن لائن بدسلوکی میں دھمکیاں، بلیک میلنگ، سائبر اسٹاکنگ، جعلی شناخت اور رضامندی کے بغیر نجی مواد شیئر کرنا شامل ہو سکتا ہے۔\n\nآپ کیا کر سکتی ہیں:\n• اسکرین شاٹس، لنکس اور متعلقہ پیغامات محفوظ کریں۔\n• ثبوت حذف کرنے سے گریز کریں۔\n• اپنے اکاؤنٹس محفوظ کریں اور متاثرہ پاس ورڈ تبدیل کریں۔\n• سنگین واقعات کی متعلقہ سائبر کرائم اتھارٹی کو اطلاع دیں۔\n• بلیک میلنگ کے جواب میں رقم یا مزید نجی مواد نہ بھیجیں۔</string>
-
     <string name="info_child">بچوں کو تحفظ، تعلیم، عزت اور بدسلوکی، استحصال اور غفلت سے بچاؤ کا حق حاصل ہے۔\n\nاگر کسی بچے کو خطرہ ہو سکتا ہے:\n• اس مسئلے کو سنجیدگی سے لیں۔\n• کسی قابلِ اعتماد ذمہ دار بالغ یا بچوں کے تحفظ کی سروس سے رابطہ کریں۔\n• اگر اس سے خطرہ بڑھ سکتا ہو تو مشتبہ شخص کا سامنا کرنے سے گریز کریں۔\n• فوری خطرے کی صورت میں ہنگامی خدمات سے رابطہ کریں۔</string>
-
     <string name="info_family">خاندانی قانون میں شادی کی رجسٹریشن، رضامندی، نان و نفقہ، طلاق، خلع، سرپرستی اور وراثت جیسے معاملات شامل ہو سکتے ہیں۔\n\nیاد رکھیں:\n• متعلقہ قانونی دستاویزات کی نقول محفوظ رکھیں۔\n• کسی دستاویز پر دستخط کرنے سے پہلے اس کی شرائط سمجھیں۔\n• اہم فیصلوں سے پہلے مستند قانونی مشورہ لیں۔\n• آپ کے مخصوص حقوق متعلقہ قانون اور آپ کے کیس کے حقائق پر منحصر ہیں۔</string>
-
     <string name="info_workplace">ملازمین کو ہراسانی، امتیازی سلوک، اجرت اور کام کے حالات سے متعلق قانونی تحفظات حاصل ہو سکتے ہیں۔\n\nمددگار اقدامات:\n• ملازمت کا ریکارڈ اور متعلقہ پیغامات محفوظ رکھیں۔\n• واقعات کی تاریخ اور تفصیلات لکھیں۔\n• اپنے ادارے کے شکایتی طریقہ کار کو دیکھیں۔\n• ضرورت پڑنے پر متعلقہ لیبر یا ہراسانی اتھارٹی سے رہنمائی لیں۔</string>
-
     <string name="info_trafficking">انسانی اسمگلنگ میں طاقت، دھوکے یا زبردستی کے ذریعے بھرتی، منتقلی یا استحصال شامل ہو سکتا ہے۔ جبری شادی ایسی شادی ہے جس میں آزادانہ اور درست رضامندی شامل نہ ہو۔\n\nحفاظتی رہنمائی:\n• دھمکیوں، زبردستی یا استحصال کو نظر انداز نہ کریں۔\n• کسی قابلِ اعتماد شخص یا متعلقہ تحفظ کی تنظیم سے رابطہ کریں۔\n• ممکن ہو تو شناختی اور سفری دستاویزات محفوظ رکھیں۔\n• اگر آپ کو دھمکایا یا قابو میں رکھا جا رہا ہے تو پیشہ ورانہ مدد حاصل کریں۔</string>
-
     <string name="info_education">تعلیم ایک اہم حق ہے۔ طلبہ کو ایسے ماحول میں سیکھنے کا موقع ملنا چاہیے جو تشدد، ہراسانی اور امتیازی سلوک سے پاک ہو۔\n\nاگر بُلنگ یا ہراسانی ہو:\n• جو کچھ ہوا اور کب ہوا، اس کا ریکارڈ رکھیں۔\n• کسی قابلِ اعتماد استاد، سرپرست یا اسکول انتظامیہ کو بتائیں۔\n• سنگین دھمکیوں یا بدسلوکی کی اطلاع متعلقہ حکام کو دیں۔\n• اگر صورتحال آپ کی حفاظت کو متاثر کرتی ہے تو مدد حاصل کریں۔</string>
 
     <!-- Emergency Help -->
     <string name="cybercrime_reporting_title">سائبر جرائم کی شکایت</string>
-    <string name="cybercrime_reporting_info">این سی سی آئی اے ہیلپ لائن: 1799
-
-آپ آن لائن ہراسانی، بلیک میلنگ، ہیکنگ اور دیگر سائبر جرائم کی شکایت درج کروا سکتی ہیں۔
-
-اسکرین شاٹس، پروفائل لنکس، صارف نام اور لین دین کا ریکارڈ محفوظ رکھیں۔</string>
-
+    <string name="cybercrime_reporting_info">این سی سی آئی اے ہیلپ لائن: 1799\n\nآپ آن لائن ہراسانی، بلیک میلنگ، ہیکنگ اور دیگر سائبر جرائم کی شکایت درج کروا سکتی ہیں۔\n\nاسکرین شاٹس، پروفائل لنکس، صارف نام اور لین دین کا ریکارڈ محفوظ رکھیں۔</string>
     <string name="call_1799">1799 پر کال کریں</string>
     <string name="open_complaint_portal">شکایت کا پورٹل کھولیں</string>
     <string name="immediate_safety_title">فوری حفاظتی تدابیر</string>
-    <string name="immediate_safety_info">• اگر ممکن ہو تو کسی محفوظ جگہ منتقل ہو جائیں۔
-
-• کسی قابلِ اعتماد شخص سے رابطہ کریں۔
-
-• دھمکی دینے والے شخص کا سامنا کرنے سے گریز کریں۔
-
-• اہم ثبوت اور دستاویزات محفوظ رکھیں۔
-
-• اگر آپ کو فوری جسمانی خطرہ ہو تو پولیس 15 سے رابطہ کریں۔</string>
+    <string name="immediate_safety_info">• اگر ممکن ہو تو کسی محفوظ جگہ منتقل ہو جائیں۔\n\n• کسی قابلِ اعتماد شخص سے رابطہ کریں۔\n\n• دھمکی دینے والے شخص کا سامنا کرنے سے گریز کریں۔\n\n• اہم ثبوت اور دستاویزات محفوظ رکھیں۔\n\n• اگر آپ کو فوری جسمانی خطرہ ہو تو پولیس 15 سے رابطہ کریں۔</string>
 
     <!-- Emergency Help Screen -->
     <string name="emergency_page_title">ہنگامی مدد</string>
@@ -110,4 +90,65 @@
     <string name="personal_safety_heading">ذاتی تحفظ</string>
     <string name="view_safety_tips">فوری حفاظتی تدابیر دیکھیں</string>
     <string name="emergency_footer">اگر آپ فوری خطرے میں ہیں تو ہنگامی خدمات سے رابطہ کریں۔</string>
+
+    <!-- Complaint Drafting -->
+    <string name="complaint_page_title">شکایت تیار کریں</string>
+    <string name="complaint_page_subtitle">اپنے تجربے کو ایک واضح اور منظم شکایت میں تبدیل کریں۔</string>
+    <string name="complaint_details_heading">شکایت کی تفصیلات</string>
+    <string name="complaint_title_hint">شکایت کا عنوان</string>
+    <string name="incident_date_hint">واقعے کی تاریخ (اختیاری)</string>
+    <string name="incident_location_hint">واقعے کا مقام (اختیاری)</string>
+    <string name="complaint_description_hint">جو کچھ ہوا اس کی تفصیل بیان کریں...</string>
+    <string name="complaint_privacy_note">آپ حساس ذاتی معلومات شامل نہ کرنے کا انتخاب کر سکتی ہیں۔ شکایت شیئر کرنے سے پہلے اس کا جائزہ ضرور لیں۔</string>
+    <string name="view_saved_drafts">محفوظ شدہ شکایات دیکھیں</string>
+    <string name="generate_complaint_draft">شکایت کا مسودہ تیار کریں</string>
+
+    <string-array name="complaint_categories">
+        <item>شکایت کی قسم منتخب کریں</item>
+        <item>ہراسانی اور بدسلوکی</item>
+        <item>گھریلو تشدد</item>
+        <item>سائبر کرائم</item>
+        <item>بچوں کا تحفظ</item>
+        <item>کام کی جگہ پر ہراسانی</item>
+        <item>جائیداد اور وراثت</item>
+        <item>تعلیم کے حقوق</item>
+        <item>دیگر</item>
+    </string-array>
+
+    <string name="validation_complaint_title">براہِ کرم شکایت کا عنوان درج کریں۔</string>
+    <string name="validation_complaint_category">براہِ کرم شکایت کی قسم منتخب کریں۔</string>
+    <string name="validation_complaint_description">براہِ کرم واقعے کی تفصیل بیان کریں۔</string>
+
+    <string name="formal_complaint">باضابطہ شکایت</string>
+    <string name="subject_label">موضوع:</string>
+    <string name="category_label">قسم:</string>
+    <string name="incident_date_label">واقعے کی تاریخ:</string>
+    <string name="incident_location_label">مقام:</string>
+    <string name="incident_description_label">واقعے کی تفصیل:</string>
+    <string name="not_provided">درج نہیں کیا گیا</string>
+    <string name="complaint_closing">میری مؤدبانہ درخواست ہے کہ اس معاملے کا جائزہ لیا جائے اور متعلقہ قانون کے مطابق مناسب کارروائی کی جائے۔</string>
+    <string name="complaint_disclaimer">نوٹ: یہ صرف جائزے کے لیے ایک مسودہ ہے۔ کسی ادارے میں جمع کروانے سے پہلے تمام تفصیلات کی تصدیق کر لیں۔</string>
+
+    <string name="your_complaint_draft">آپ کی شکایت کا مسودہ</string>
+    <string name="copy_draft">مسودہ کاپی کریں</string>
+    <string name="share_draft">مسودہ شیئر کریں</string>
+    <string name="save_draft">مسودہ محفوظ کریں</string>
+    <string name="complaint_copied">شکایت کامیابی سے کاپی ہو گئی۔</string>
+    <string name="complaint_saved">شکایت کا مسودہ محفوظ ہو گیا۔</string>
+    <string name="share_complaint_title">شکایت کا مسودہ</string>
+    <string name="share_complaint_chooser">شکایت کا مسودہ شیئر کریں</string>
+
+    <string name="saved_drafts_title">محفوظ شدہ مسودے</string>
+    <string name="saved_drafts_empty">آپ نے ابھی تک کوئی شکایت محفوظ نہیں کی۔</string>
+    <string name="your_saved_drafts">آپ کے محفوظ شدہ مسودے</string>
+    <string name="draft_options">مسودے کے اختیارات</string>
+    <string name="open_draft">مسودہ کھولیں</string>
+    <string name="saved_complaint">محفوظ شدہ شکایت</string>
+    <string name="delete_draft">مسودہ حذف کریں</string>
+    <string name="delete_draft_title">مسودہ حذف کریں؟</string>
+    <string name="delete_draft_message">یہ محفوظ شدہ مسودہ مستقل طور پر حذف ہو جائے گا۔</string>
+    <string name="draft_deleted">مسودہ حذف کر دیا گیا۔</string>
+    <string name="cancel">منسوخ کریں</string>
+    <string name="complaint_clip_label">شکایت کا مسودہ</string>
+
 </resources>
