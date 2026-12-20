@@ -38,4 +38,9 @@
     <string name="action_settings">Settings</string>
     <string name="first_fragment_label">First Fragment</string>
     <string name="second_fragment_label">Second Fragment</string>
+    <string name="know_your_rights">Know your rights.</string>
+    <string name="justice_subtitle">Knowledge is your first step towards justice.</string>
+    <string name="explore">EXPLORE</string>
+    <string name="dashboard_tagline">You deserve to know your rights.</string>
+    <string name="ai_legal_assistant">AI Legal Assistant</string>
 </resources>
