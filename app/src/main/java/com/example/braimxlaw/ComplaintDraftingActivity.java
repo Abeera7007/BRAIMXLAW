@@ -1,24 +1,31 @@
 
-        package com.example.braimxlaw;
+package com.example.braimxlaw;
 
-import android.content.Intent;
+import android.app.AlertDialog;
 import android.content.ClipData;
 import android.content.ClipboardManager;
 import android.content.Context;
+import android.content.Intent;
+import android.content.SharedPreferences;
 import android.os.Bundle;
 import android.widget.ArrayAdapter;
 import android.widget.Button;
 import android.widget.EditText;
 import android.widget.Spinner;
 import android.widget.Toast;
-import android.app.AlertDialog;
 
 import androidx.appcompat.app.AppCompatActivity;
+
+import java.util.ArrayList;
+import java.util.Map;
 
 public class ComplaintDraftingActivity extends AppCompatActivity {
 
     private EditText title, date, location, description;
     private Spinner category;
+
+    private SharedPreferences preferences;
+    private String currentDraft = "";
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -33,6 +40,12 @@ public class ComplaintDraftingActivity extends AppCompatActivity {
 
         Button generate = findViewById(R.id.btnGenerateComplaint);
         Button back = findViewById(R.id.btnComplaintBack);
+        Button savedDrafts = findViewById(R.id.btnViewSavedDrafts);
+
+        preferences = getSharedPreferences(
+                "BRAIMXLAW_DRAFTS",
+                MODE_PRIVATE
+        );
 
         String[] categories = {
                 "Select Complaint Category",
@@ -59,6 +72,7 @@ public class ComplaintDraftingActivity extends AppCompatActivity {
         category.setAdapter(adapter);
 
         generate.setOnClickListener(v -> generateComplaint());
+        savedDrafts.setOnClickListener(v -> showSavedDrafts());
         back.setOnClickListener(v -> finish());
     }
 
@@ -69,9 +83,6 @@ public class ComplaintDraftingActivity extends AppCompatActivity {
         String incidentLocation = location.getText().toString().trim();
         String complaintDescription =
                 description.getText().toString().trim();
-
-        String complaintCategory =
-                category.getSelectedItem().toString();
 
         if (complaintTitle.isEmpty()) {
             title.setError("Please enter a complaint title");
@@ -92,7 +103,9 @@ public class ComplaintDraftingActivity extends AppCompatActivity {
             return;
         }
 
-        String draft =
+        String complaintCategory = category.getSelectedItem().toString();
+
+        currentDraft =
                 "FORMAL COMPLAINT\n\n" +
                         "Subject: " + complaintTitle + "\n\n" +
                         "Category: " + complaintCategory + "\n\n" +
@@ -111,7 +124,7 @@ public class ComplaintDraftingActivity extends AppCompatActivity {
                         "Note: This is a draft for review. Please verify all details " +
                         "before submitting it to an authority.";
 
-        showDraft(draft);
+        showDraft(currentDraft);
     }
 
     private void showDraft(String draft) {
@@ -121,47 +134,161 @@ public class ComplaintDraftingActivity extends AppCompatActivity {
                 .setMessage(draft)
                 .setPositiveButton("Copy Draft", null)
                 .setNeutralButton("Share Draft", null)
-                .setNegativeButton("Close", null)
+                .setNegativeButton("Save Draft", null)
                 .create();
 
         dialog.setOnShowListener(d -> {
 
             dialog.getButton(AlertDialog.BUTTON_POSITIVE)
-                    .setOnClickListener(v -> {
-
-                        ClipboardManager clipboard =
-                                (ClipboardManager) getSystemService(
-                                        Context.CLIPBOARD_SERVICE
-                                );
-
-                        ClipData clip = ClipData.newPlainText(
-                                "Complaint Draft",
-                                draft
-                        );
-
-                        clipboard.setPrimaryClip(clip);
-
-                        Toast.makeText(this,
-                                "Complaint copied successfully",
-                                Toast.LENGTH_SHORT).show();
-                    });
+                    .setOnClickListener(v -> copyDraft(draft));
 
             dialog.getButton(AlertDialog.BUTTON_NEUTRAL)
-                    .setOnClickListener(v -> {
+                    .setOnClickListener(v -> shareDraft(draft));
 
-                        Intent shareIntent = new Intent(Intent.ACTION_SEND);
-                        shareIntent.setType("text/plain");
-                        shareIntent.putExtra(Intent.EXTRA_SUBJECT,
-                                "Complaint Draft");
-                        shareIntent.putExtra(Intent.EXTRA_TEXT, draft);
-
-                        startActivity(Intent.createChooser(
-                                shareIntent,
-                                "Share Complaint Draft"
-                        ));
-                    });
+            dialog.getButton(AlertDialog.BUTTON_NEGATIVE)
+                    .setOnClickListener(v -> saveDraft(draft));
         });
 
         dialog.show();
+    }
+
+    private void copyDraft(String draft) {
+
+        ClipboardManager clipboard =
+                (ClipboardManager) getSystemService(
+                        Context.CLIPBOARD_SERVICE
+                );
+
+        ClipData clip = ClipData.newPlainText(
+                "Complaint Draft",
+                draft
+        );
+
+        clipboard.setPrimaryClip(clip);
+
+        Toast.makeText(this,
+                "Complaint copied successfully",
+                Toast.LENGTH_SHORT).show();
+    }
+
+    private void shareDraft(String draft) {
+
+        Intent shareIntent = new Intent(Intent.ACTION_SEND);
+        shareIntent.setType("text/plain");
+        shareIntent.putExtra(Intent.EXTRA_SUBJECT, "Complaint Draft");
+        shareIntent.putExtra(Intent.EXTRA_TEXT, draft);
+
+        startActivity(Intent.createChooser(
+                shareIntent,
+                "Share Complaint Draft"
+        ));
+    }
+
+    private void saveDraft(String draft) {
+
+        String id = "draft_" + System.currentTimeMillis();
+
+        preferences.edit()
+                .putString(id, draft)
+                .apply();
+
+        Toast.makeText(this,
+                "Complaint draft saved successfully",
+                Toast.LENGTH_SHORT).show();
+    }
+
+    private void showSavedDrafts() {
+
+        Map<String, ?> allDrafts = preferences.getAll();
+
+        if (allDrafts.isEmpty()) {
+            new AlertDialog.Builder(this)
+                    .setTitle("Saved Drafts")
+                    .setMessage("You haven't saved any complaint drafts yet.")
+                    .setPositiveButton("OK", null)
+                    .show();
+            return;
+        }
+
+        ArrayList<String> ids = new ArrayList<>();
+        ArrayList<String> labels = new ArrayList<>();
+
+        for (Map.Entry<String, ?> entry : allDrafts.entrySet()) {
+            ids.add(entry.getKey());
+
+            String draft = String.valueOf(entry.getValue());
+            String label = draft.replace("FORMAL COMPLAINT\n\n", "");
+
+            if (label.length() > 55) {
+                label = label.substring(0, 55) + "...";
+            }
+
+            labels.add(label);
+        }
+
+        new AlertDialog.Builder(this)
+                .setTitle("Your Saved Drafts")
+                .setItems(labels.toArray(new String[0]),
+                        (dialog, which) -> {
+                            String id = ids.get(which);
+                            String draft = preferences.getString(id, "");
+
+                            showSavedDraftOptions(id, draft);
+                        })
+                .setNegativeButton("Close", null)
+                .show();
+    }
+
+    private void showSavedDraftOptions(String id, String draft) {
+
+        String[] options = {
+                "Open Draft",
+                "Copy Draft",
+                "Share Draft",
+                "Delete Draft"
+        };
+
+        new AlertDialog.Builder(this)
+                .setTitle("Draft Options")
+                .setItems(options, (dialog, which) -> {
+
+                    switch (which) {
+
+                        case 0:
+                            new AlertDialog.Builder(this)
+                                    .setTitle("Saved Complaint")
+                                    .setMessage(draft)
+                                    .setPositiveButton("Close", null)
+                                    .show();
+                            break;
+
+                        case 1:
+                            copyDraft(draft);
+                            break;
+
+                        case 2:
+                            shareDraft(draft);
+                            break;
+
+                        case 3:
+                            new AlertDialog.Builder(this)
+                                    .setTitle("Delete Draft?")
+                                    .setMessage("This saved draft will be permanently deleted.")
+                                    .setPositiveButton("Delete",
+                                            (d, w) -> {
+                                                preferences.edit()
+                                                        .remove(id)
+                                                        .apply();
+
+                                                Toast.makeText(this,
+                                                        "Draft deleted",
+                                                        Toast.LENGTH_SHORT).show();
+                                            })
+                                    .setNegativeButton("Cancel", null)
+                                    .show();
+                            break;
+                    }
+                })
+                .show();
     }
 }
