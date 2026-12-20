@@ -25,7 +25,6 @@ public class ComplaintDraftingActivity extends AppCompatActivity {
     private Spinner category;
 
     private SharedPreferences preferences;
-    private String currentDraft = "";
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -47,23 +46,12 @@ public class ComplaintDraftingActivity extends AppCompatActivity {
                 MODE_PRIVATE
         );
 
-        String[] categories = {
-                "Select Complaint Category",
-                "Harassment & Abuse",
-                "Domestic Violence",
-                "Cybercrime",
-                "Child Protection",
-                "Workplace Harassment",
-                "Property & Inheritance",
-                "Education Rights",
-                "Other"
-        };
-
-        ArrayAdapter<String> adapter = new ArrayAdapter<>(
-                this,
-                android.R.layout.simple_spinner_item,
-                categories
-        );
+        ArrayAdapter<CharSequence> adapter =
+                ArrayAdapter.createFromResource(
+                        this,
+                        R.array.complaint_categories,
+                        android.R.layout.simple_spinner_item
+                );
 
         adapter.setDropDownViewResource(
                 android.R.layout.simple_spinner_dropdown_item
@@ -85,56 +73,68 @@ public class ComplaintDraftingActivity extends AppCompatActivity {
                 description.getText().toString().trim();
 
         if (complaintTitle.isEmpty()) {
-            title.setError("Please enter a complaint title");
+            title.setError(getString(R.string.validation_complaint_title));
             title.requestFocus();
             return;
         }
 
         if (category.getSelectedItemPosition() == 0) {
-            Toast.makeText(this,
-                    "Please select a complaint category",
-                    Toast.LENGTH_SHORT).show();
+            Toast.makeText(
+                    this,
+                    R.string.validation_complaint_category,
+                    Toast.LENGTH_SHORT
+            ).show();
             return;
         }
 
         if (complaintDescription.isEmpty()) {
-            description.setError("Please describe what happened");
+            description.setError(
+                    getString(R.string.validation_complaint_description)
+            );
             description.requestFocus();
             return;
         }
 
-        String complaintCategory = category.getSelectedItem().toString();
+        String complaintCategory =
+                category.getSelectedItem().toString();
 
-        currentDraft =
-                "FORMAL COMPLAINT\n\n" +
-                        "Subject: " + complaintTitle + "\n\n" +
-                        "Category: " + complaintCategory + "\n\n" +
-                        "Date of Incident: " +
-                        (incidentDate.isEmpty() ? "Not provided" : incidentDate) +
-                        "\n\n" +
-                        "Location: " +
-                        (incidentLocation.isEmpty() ? "Not provided" : incidentLocation) +
-                        "\n\n" +
-                        "Description of Incident:\n" +
-                        complaintDescription +
-                        "\n\n" +
-                        "I respectfully request that this matter be reviewed " +
-                        "and appropriate action be taken according to applicable law." +
-                        "\n\n" +
-                        "Note: This is a draft for review. Please verify all details " +
-                        "before submitting it to an authority.";
+        String draft =
+                getString(R.string.formal_complaint) + "\n\n" +
 
-        showDraft(currentDraft);
+                        getString(R.string.subject_label) + " " +
+                        complaintTitle + "\n\n" +
+
+                        getString(R.string.category_label) + " " +
+                        complaintCategory + "\n\n" +
+
+                        getString(R.string.incident_date_label) + " " +
+                        (incidentDate.isEmpty()
+                                ? getString(R.string.not_provided)
+                                : incidentDate) + "\n\n" +
+
+                        getString(R.string.incident_location_label) + " " +
+                        (incidentLocation.isEmpty()
+                                ? getString(R.string.not_provided)
+                                : incidentLocation) + "\n\n" +
+
+                        getString(R.string.incident_description_label) + "\n" +
+                        complaintDescription + "\n\n" +
+
+                        getString(R.string.complaint_closing) + "\n\n" +
+
+                        getString(R.string.complaint_disclaimer);
+
+        showDraft(draft);
     }
 
     private void showDraft(String draft) {
 
         AlertDialog dialog = new AlertDialog.Builder(this)
-                .setTitle("Your Complaint Draft")
+                .setTitle(R.string.your_complaint_draft)
                 .setMessage(draft)
-                .setPositiveButton("Copy Draft", null)
-                .setNeutralButton("Share Draft", null)
-                .setNegativeButton("Save Draft", null)
+                .setPositiveButton(R.string.copy_draft, null)
+                .setNeutralButton(R.string.share_draft, null)
+                .setNegativeButton(R.string.save_draft, null)
                 .create();
 
         dialog.setOnShowListener(d -> {
@@ -160,27 +160,34 @@ public class ComplaintDraftingActivity extends AppCompatActivity {
                 );
 
         ClipData clip = ClipData.newPlainText(
-                "Complaint Draft",
+                getString(R.string.complaint_clip_label),
                 draft
         );
 
         clipboard.setPrimaryClip(clip);
 
-        Toast.makeText(this,
-                "Complaint copied successfully",
-                Toast.LENGTH_SHORT).show();
+        Toast.makeText(
+                this,
+                R.string.complaint_copied,
+                Toast.LENGTH_SHORT
+        ).show();
     }
 
     private void shareDraft(String draft) {
 
         Intent shareIntent = new Intent(Intent.ACTION_SEND);
         shareIntent.setType("text/plain");
-        shareIntent.putExtra(Intent.EXTRA_SUBJECT, "Complaint Draft");
+
+        shareIntent.putExtra(
+                Intent.EXTRA_SUBJECT,
+                getString(R.string.share_complaint_title)
+        );
+
         shareIntent.putExtra(Intent.EXTRA_TEXT, draft);
 
         startActivity(Intent.createChooser(
                 shareIntent,
-                "Share Complaint Draft"
+                getString(R.string.share_complaint_chooser)
         ));
     }
 
@@ -192,9 +199,11 @@ public class ComplaintDraftingActivity extends AppCompatActivity {
                 .putString(id, draft)
                 .apply();
 
-        Toast.makeText(this,
-                "Complaint draft saved successfully",
-                Toast.LENGTH_SHORT).show();
+        Toast.makeText(
+                this,
+                R.string.complaint_saved,
+                Toast.LENGTH_SHORT
+        ).show();
     }
 
     private void showSavedDrafts() {
@@ -202,11 +211,13 @@ public class ComplaintDraftingActivity extends AppCompatActivity {
         Map<String, ?> allDrafts = preferences.getAll();
 
         if (allDrafts.isEmpty()) {
+
             new AlertDialog.Builder(this)
-                    .setTitle("Saved Drafts")
-                    .setMessage("You haven't saved any complaint drafts yet.")
-                    .setPositiveButton("OK", null)
+                    .setTitle(R.string.saved_drafts_title)
+                    .setMessage(R.string.saved_drafts_empty)
+                    .setPositiveButton(R.string.close, null)
                     .show();
+
             return;
         }
 
@@ -214,10 +225,15 @@ public class ComplaintDraftingActivity extends AppCompatActivity {
         ArrayList<String> labels = new ArrayList<>();
 
         for (Map.Entry<String, ?> entry : allDrafts.entrySet()) {
+
             ids.add(entry.getKey());
 
             String draft = String.valueOf(entry.getValue());
-            String label = draft.replace("FORMAL COMPLAINT\n\n", "");
+
+            String label = draft.replace(
+                    getString(R.string.formal_complaint) + "\n\n",
+                    ""
+            );
 
             if (label.length() > 55) {
                 label = label.substring(0, 55) + "...";
@@ -227,38 +243,46 @@ public class ComplaintDraftingActivity extends AppCompatActivity {
         }
 
         new AlertDialog.Builder(this)
-                .setTitle("Your Saved Drafts")
-                .setItems(labels.toArray(new String[0]),
+                .setTitle(R.string.your_saved_drafts)
+                .setItems(
+                        labels.toArray(new String[0]),
                         (dialog, which) -> {
+
                             String id = ids.get(which);
-                            String draft = preferences.getString(id, "");
+                            String draft =
+                                    preferences.getString(id, "");
 
                             showSavedDraftOptions(id, draft);
-                        })
-                .setNegativeButton("Close", null)
+                        }
+                )
+                .setNegativeButton(R.string.close, null)
                 .show();
     }
 
     private void showSavedDraftOptions(String id, String draft) {
 
         String[] options = {
-                "Open Draft",
-                "Copy Draft",
-                "Share Draft",
-                "Delete Draft"
+                getString(R.string.open_draft),
+                getString(R.string.copy_draft),
+                getString(R.string.share_draft),
+                getString(R.string.delete_draft)
         };
 
         new AlertDialog.Builder(this)
-                .setTitle("Draft Options")
+                .setTitle(R.string.draft_options)
                 .setItems(options, (dialog, which) -> {
 
                     switch (which) {
 
                         case 0:
+
                             new AlertDialog.Builder(this)
-                                    .setTitle("Saved Complaint")
+                                    .setTitle(R.string.saved_complaint)
                                     .setMessage(draft)
-                                    .setPositiveButton("Close", null)
+                                    .setPositiveButton(
+                                            R.string.close,
+                                            null
+                                    )
                                     .show();
                             break;
 
@@ -271,20 +295,29 @@ public class ComplaintDraftingActivity extends AppCompatActivity {
                             break;
 
                         case 3:
+
                             new AlertDialog.Builder(this)
-                                    .setTitle("Delete Draft?")
-                                    .setMessage("This saved draft will be permanently deleted.")
-                                    .setPositiveButton("Delete",
+                                    .setTitle(R.string.delete_draft_title)
+                                    .setMessage(R.string.delete_draft_message)
+                                    .setPositiveButton(
+                                            R.string.delete,
                                             (d, w) -> {
+
                                                 preferences.edit()
                                                         .remove(id)
                                                         .apply();
 
-                                                Toast.makeText(this,
-                                                        "Draft deleted",
-                                                        Toast.LENGTH_SHORT).show();
-                                            })
-                                    .setNegativeButton("Cancel", null)
+                                                Toast.makeText(
+                                                        this,
+                                                        R.string.draft_deleted,
+                                                        Toast.LENGTH_SHORT
+                                                ).show();
+                                            }
+                                    )
+                                    .setNegativeButton(
+                                            R.string.cancel,
+                                            null
+                                    )
                                     .show();
                             break;
                     }
