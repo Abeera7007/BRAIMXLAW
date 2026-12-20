@@ -77,4 +77,37 @@
     <string name="info_trafficking">انسانی اسمگلنگ میں طاقت، دھوکے یا زبردستی کے ذریعے بھرتی، منتقلی یا استحصال شامل ہو سکتا ہے۔ جبری شادی ایسی شادی ہے جس میں آزادانہ اور درست رضامندی شامل نہ ہو۔\n\nحفاظتی رہنمائی:\n• دھمکیوں، زبردستی یا استحصال کو نظر انداز نہ کریں۔\n• کسی قابلِ اعتماد شخص یا متعلقہ تحفظ کی تنظیم سے رابطہ کریں۔\n• ممکن ہو تو شناختی اور سفری دستاویزات محفوظ رکھیں۔\n• اگر آپ کو دھمکایا یا قابو میں رکھا جا رہا ہے تو پیشہ ورانہ مدد حاصل کریں۔</string>
 
     <string name="info_education">تعلیم ایک اہم حق ہے۔ طلبہ کو ایسے ماحول میں سیکھنے کا موقع ملنا چاہیے جو تشدد، ہراسانی اور امتیازی سلوک سے پاک ہو۔\n\nاگر بُلنگ یا ہراسانی ہو:\n• جو کچھ ہوا اور کب ہوا، اس کا ریکارڈ رکھیں۔\n• کسی قابلِ اعتماد استاد، سرپرست یا اسکول انتظامیہ کو بتائیں۔\n• سنگین دھمکیوں یا بدسلوکی کی اطلاع متعلقہ حکام کو دیں۔\n• اگر صورتحال آپ کی حفاظت کو متاثر کرتی ہے تو مدد حاصل کریں۔</string>
+
+    <!-- Emergency Help -->
+    <string name="cybercrime_reporting_title">سائبر جرائم کی شکایت</string>
+    <string name="cybercrime_reporting_info">این سی سی آئی اے ہیلپ لائن: 1799
+
+آپ آن لائن ہراسانی، بلیک میلنگ، ہیکنگ اور دیگر سائبر جرائم کی شکایت درج کروا سکتی ہیں۔
+
+اسکرین شاٹس، پروفائل لنکس، صارف نام اور لین دین کا ریکارڈ محفوظ رکھیں۔</string>
+
+    <string name="call_1799">1799 پر کال کریں</string>
+    <string name="open_complaint_portal">شکایت کا پورٹل کھولیں</string>
+    <string name="immediate_safety_title">فوری حفاظتی تدابیر</string>
+    <string name="immediate_safety_info">• اگر ممکن ہو تو کسی محفوظ جگہ منتقل ہو جائیں۔
+
+• کسی قابلِ اعتماد شخص سے رابطہ کریں۔
+
+• دھمکی دینے والے شخص کا سامنا کرنے سے گریز کریں۔
+
+• اہم ثبوت اور دستاویزات محفوظ رکھیں۔
+
+• اگر آپ کو فوری جسمانی خطرہ ہو تو پولیس 15 سے رابطہ کریں۔</string>
+
+    <!-- Emergency Help Screen -->
+    <string name="emergency_page_title">ہنگامی مدد</string>
+    <string name="emergency_page_subtitle">مدد دستیاب ہے۔ اپنی ضرورت کے مطابق مدد منتخب کریں۔</string>
+    <string name="emergency_contacts_heading">ہنگامی رابطہ نمبر</string>
+    <string name="police_emergency">پولیس ایمرجنسی — 15</string>
+    <string name="rescue_ambulance">ریسکیو / ایمبولینس — 1122</string>
+    <string name="report_cybercrime_heading">سائبر کرائم کی شکایت</string>
+    <string name="cybercrime_help_button">سائبر کرائم مدد — NCCIA 1799</string>
+    <string name="personal_safety_heading">ذاتی تحفظ</string>
+    <string name="view_safety_tips">فوری حفاظتی تدابیر دیکھیں</string>
+    <string name="emergency_footer">اگر آپ فوری خطرے میں ہیں تو ہنگامی خدمات سے رابطہ کریں۔</string>
 </resources>
