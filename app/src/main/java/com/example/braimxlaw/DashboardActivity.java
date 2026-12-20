@@ -17,7 +17,15 @@ public class DashboardActivity extends AppCompatActivity {
         Button legalLibrary = findViewById(R.id.btnLegalLibrary);
         Button aiAssistant = findViewById(R.id.btnAiAssistant);
         Button emergency = findViewById(R.id.btnEmergency);
+        Button btnMySpace = findViewById(R.id.btnMySpace);
 
+        btnMySpace.setOnClickListener(v -> {
+            Intent intent = new Intent(
+                    DashboardActivity.this,
+                    MySpaceActivity.class
+            );
+            startActivity(intent);
+        });
         legalLibrary.setOnClickListener(v -> {
             startActivity(new Intent(
                     DashboardActivity.this,
