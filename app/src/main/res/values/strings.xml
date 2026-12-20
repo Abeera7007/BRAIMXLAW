@@ -50,6 +50,7 @@
     <string name="important_notice">IMPORTANT NOTICE</string>
     <string name="welcome_disclaimer">BRAIMXLAW provides general legal information and support navigation. It is not a law firm and does not replace qualified legal advice. AI-generated information may be incomplete. Always verify important matters through official sources or qualified professionals.</string>
     <string name="emergency_help_label">! Emergency Help</string>
+
     <!-- Legal Library screen -->
     <string name="legal_library_title">Legal Library</string>
     <string name="legal_library_subtitle">Explore your rights and understand the laws that may protect you.</string>
@@ -69,41 +70,21 @@
 
     <!-- Legal topic information -->
     <string name="info_domestic">Domestic violence can include physical harm, threats, emotional abuse, intimidation and controlling behaviour.\n\nIf you are facing abuse:\n• Prioritise your immediate safety.\n• Reach out to someone you trust.\n• Keep records of incidents if it is safe to do so.\n• Seek help from local protection services or a qualified lawyer.\n\nProtection options and procedures depend on your location and circumstances.</string>
-
     <string name="info_women">Women have legal protections against harassment and discrimination.\n\nImportant awareness points:\n• Workplace harassment can be reported through relevant organisational and legal complaint mechanisms.\n• Keep messages, emails and other evidence where safe.\n• Seek guidance from relevant authorities or a lawyer.\n• You should not be pressured to remain silent about harassment.</string>
-
     <string name="info_cybercrime">Online abuse may include threats, blackmail, cyberstalking, impersonation and sharing private content without consent.\n\nWhat you can do:\n• Save screenshots, links and relevant messages.\n• Avoid deleting evidence.\n• Secure your accounts and change compromised passwords.\n• Report serious incidents to the relevant cybercrime authority.\n• Do not send money or more private material in response to blackmail.</string>
-
     <string name="info_child">Children have rights to safety, education, dignity and protection from abuse, exploitation and neglect.\n\nIf a child may be at risk:\n• Take the concern seriously.\n• Contact a trusted and responsible adult or child protection service.\n• Avoid confronting a suspected abuser if it could increase danger.\n• In an immediate emergency, contact emergency services.</string>
-
     <string name="info_family">Family law matters can involve marriage registration, consent, maintenance, divorce, khula, guardianship and inheritance.\n\nRemember:\n• Keep copies of relevant legal documents.\n• Understand the terms before signing any document.\n• Seek qualified legal advice before making important decisions.\n• Your specific rights depend on the applicable law and facts of your case.</string>
-
     <string name="info_workplace">Workers have protections relating to harassment, discrimination, wages and workplace conditions.\n\nHelpful steps:\n• Keep employment records and relevant communications.\n• Document incidents with dates and details.\n• Check your organisation\'s complaint procedure.\n• Seek guidance from the relevant labour or harassment authority when needed.</string>
-
     <string name="info_trafficking">Human trafficking can involve recruitment, transportation or exploitation through force, fraud or coercion. Forced marriage involves marriage without free and valid consent.\n\nSafety guidance:\n• Do not ignore threats, coercion or exploitation.\n• Contact a trusted person or relevant protection organisation.\n• Keep identity and travel documents safe if possible.\n• Seek professional help if you are being threatened or controlled.</string>
-
     <string name="info_education">Education is an important right. Students should be able to learn in an environment free from violence, harassment and discrimination.\n\nIf bullying or harassment occurs:\n• Record what happened and when.\n• Tell a trusted teacher, guardian or school authority.\n• Report serious threats or abuse to the appropriate authority.\n• Seek support if the situation affects your safety.</string>
 
     <!-- Emergency Help -->
     <string name="cybercrime_reporting_title">Cybercrime Reporting</string>
-    <string name="cybercrime_reporting_info">NCCIA Helpline: 1799
-
-You can report online harassment, blackmail, hacking and other cybercrime.
-
-Preserve screenshots, profile links, usernames and transaction records.</string>
-
+    <string name="cybercrime_reporting_info">NCCIA Helpline: 1799\n\nYou can report online harassment, blackmail, hacking and other cybercrime.\n\nPreserve screenshots, profile links, usernames and transaction records.</string>
     <string name="call_1799">Call 1799</string>
     <string name="open_complaint_portal">Open Complaint Portal</string>
     <string name="immediate_safety_title">Immediate Safety Tips</string>
-    <string name="immediate_safety_info">• Move to a safer place if possible.
-
-• Contact someone you trust.
-
-• Avoid confronting a threatening person.
-
-• Keep important evidence and documents safe.
-
-• If you are in immediate physical danger, contact Police 15.</string>
+    <string name="immediate_safety_info">• Move to a safer place if possible.\n\n• Contact someone you trust.\n\n• Avoid confronting a threatening person.\n\n• Keep important evidence and documents safe.\n\n• If you are in immediate physical danger, contact Police 15.</string>
 
     <!-- Emergency Help Screen -->
     <string name="emergency_page_title">Emergency Help</string>
@@ -116,4 +97,64 @@ Preserve screenshots, profile links, usernames and transaction records.</string>
     <string name="personal_safety_heading">PERSONAL SAFETY</string>
     <string name="view_safety_tips">View Immediate Safety Tips</string>
     <string name="emergency_footer">If you are in immediate danger, contact emergency services.</string>
+
+    <!-- Complaint Drafting -->
+    <string name="complaint_page_title">Complaint Drafting</string>
+    <string name="complaint_page_subtitle">Turn your experience into a clear, organized complaint.</string>
+    <string name="complaint_details_heading">COMPLAINT DETAILS</string>
+    <string name="complaint_title_hint">Complaint title</string>
+    <string name="incident_date_hint">Incident date (optional)</string>
+    <string name="incident_location_hint">Incident location (optional)</string>
+    <string name="complaint_description_hint">Describe what happened. Include relevant details...</string>
+    <string name="complaint_privacy_note">You can leave out sensitive personal information. Review your complaint before sharing it.</string>
+    <string name="view_saved_drafts">View Saved Drafts</string>
+    <string name="generate_complaint_draft">Generate Complaint Draft</string>
+
+    <string-array name="complaint_categories">
+        <item>Select Complaint Category</item>
+        <item>Harassment &amp; Abuse</item>
+        <item>Domestic Violence</item>
+        <item>Cybercrime</item>
+        <item>Child Protection</item>
+        <item>Workplace Harassment</item>
+        <item>Property &amp; Inheritance</item>
+        <item>Education Rights</item>
+        <item>Other</item>
+    </string-array>
+
+    <string name="validation_complaint_title">Please enter a complaint title</string>
+    <string name="validation_complaint_category">Please select a complaint category</string>
+    <string name="validation_complaint_description">Please describe what happened</string>
+
+    <string name="formal_complaint">FORMAL COMPLAINT</string>
+    <string name="subject_label">Subject:</string>
+    <string name="category_label">Category:</string>
+    <string name="incident_date_label">Date of Incident:</string>
+    <string name="incident_location_label">Location:</string>
+    <string name="incident_description_label">Description of Incident:</string>
+    <string name="not_provided">Not provided</string>
+    <string name="complaint_closing">I respectfully request that this matter be reviewed and appropriate action be taken according to applicable law.</string>
+    <string name="complaint_disclaimer">Note: This is a draft for review. Please verify all details before submitting it to an authority.</string>
+
+    <string name="your_complaint_draft">Your Complaint Draft</string>
+    <string name="copy_draft">Copy Draft</string>
+    <string name="share_draft">Share Draft</string>
+    <string name="save_draft">Save Draft</string>
+    <string name="complaint_copied">Complaint copied successfully</string>
+    <string name="complaint_saved">Complaint draft saved successfully</string>
+    <string name="share_complaint_title">Complaint Draft</string>
+    <string name="share_complaint_chooser">Share Complaint Draft</string>
+
+    <string name="saved_drafts_title">Saved Drafts</string>
+    <string name="saved_drafts_empty">No complaint drafts have been saved yet.</string>
+    <string name="your_saved_drafts">Your Saved Drafts</string>
+    <string name="draft_options">Draft Options</string>
+    <string name="open_draft">Open Draft</string>
+    <string name="saved_complaint">Saved Complaint</string>
+    <string name="delete_draft">Delete Draft</string>
+    <string name="delete_draft_title">Delete Draft?</string>
+    <string name="delete_draft_message">This saved draft will be permanently deleted.</string>
+    <string name="draft_deleted">Draft deleted</string>
+    <string name="complaint_clip_label">Complaint Draft</string>
+
 </resources>
