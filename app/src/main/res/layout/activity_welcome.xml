@@ -3,7 +3,8 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:background="@color/background"
-    android:fillViewport="true">
+    android:fillViewport="true"
+    android:layoutDirection="locale">
 
     <LinearLayout
         android:layout_width="match_parent"
@@ -28,31 +29,34 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="65dp"
-            android:text="Your rights.\nYour voice.\nYour way."
+            android:text="@string/welcome_heading"
             android:textColor="@color/primary_text"
             android:textSize="35sp"
             android:textStyle="bold"
-            android:lineSpacingExtra="5dp" />
+            android:lineSpacingExtra="5dp"
+            android:textDirection="locale" />
 
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="18dp"
-            android:text="Understand your rights and discover the support available to you."
+            android:text="@string/welcome_subtitle"
             android:textColor="@color/secondary_text"
             android:textSize="16sp"
-            android:lineSpacingExtra="6dp" />
+            android:lineSpacingExtra="6dp"
+            android:textDirection="locale" />
 
         <!-- Language selection -->
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="38dp"
-            android:text="CHOOSE YOUR LANGUAGE"
+            android:text="@string/choose_language"
             android:textColor="@color/secondary_text"
             android:textSize="11sp"
             android:textStyle="bold"
-            android:letterSpacing="0.1" />
+            android:letterSpacing="0.1"
+            android:textDirection="locale" />
 
         <LinearLayout
             android:layout_width="match_parent"
@@ -66,7 +70,7 @@
                 android:layout_width="0dp"
                 android:layout_height="match_parent"
                 android:layout_weight="1"
-                android:text="English"
+                android:text="@string/english"
                 android:textAllCaps="false"
                 android:textColor="@color/background"
                 android:backgroundTint="@color/orange" />
@@ -77,7 +81,7 @@
                 android:layout_height="match_parent"
                 android:layout_weight="1"
                 android:layout_marginStart="12dp"
-                android:text="اردو"
+                android:text="@string/urdu"
                 android:textAllCaps="false"
                 android:textColor="@color/primary_text"
                 android:backgroundTint="@color/surface" />
@@ -90,7 +94,7 @@
             android:layout_width="match_parent"
             android:layout_height="58dp"
             android:layout_marginTop="38dp"
-            android:text="Continue as Guest"
+            android:text="@string/continue_guest"
             android:textAllCaps="false"
             android:textSize="16sp"
             android:textStyle="bold"
@@ -103,7 +107,7 @@
             android:layout_width="match_parent"
             android:layout_height="56dp"
             android:layout_marginTop="12dp"
-            android:text="Login / Create Account"
+            android:text="@string/login_create_account"
             android:textAllCaps="false"
             android:textSize="15sp"
             android:textColor="@color/lime"
@@ -121,7 +125,7 @@
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="IMPORTANT NOTICE"
+                android:text="@string/important_notice"
                 android:textColor="@color/orange"
                 android:textStyle="bold"
                 android:textSize="12sp" />
@@ -130,10 +134,11 @@
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="10dp"
-                android:text="BRAIMXLAW provides general legal information and support navigation. It is not a law firm and does not replace qualified legal advice. AI-generated information may be incomplete. Always verify important matters through official sources or qualified professionals."
+                android:text="@string/welcome_disclaimer"
                 android:textColor="@color/secondary_text"
                 android:textSize="13sp"
-                android:lineSpacingExtra="4dp" />
+                android:lineSpacingExtra="4dp"
+                android:textDirection="locale" />
 
         </LinearLayout>
 
@@ -144,7 +149,7 @@
             android:layout_height="wrap_content"
             android:layout_marginTop="28dp"
             android:layout_marginBottom="25dp"
-            android:text="!   Emergency Help"
+            android:text="@string/emergency_help_label"
             android:textColor="@color/pink"
             android:textSize="15sp"
             android:textStyle="bold" />
