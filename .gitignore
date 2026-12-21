@@ -18,3 +18,16 @@ local.properties
 # Firebase configuration
 app/google-services.json
 
+
+# BRAIMXLAW AI backups and temporary files
+BRAIMXLAW_AI.zip
+BRAIMXLAW_AI/models/**/*.zip
+BRAIMXLAW_AI/models/**/checkpoint-*/
+BRAIMXLAW_AI/models/**/optimizer.pt
+
+# Keep original legal source PDFs local until reviewed
+BRAIMXLAW_AI/protection_safety/source_documents/
+
+# Python crash logs
+hs_err_pid*.log
+replay_pid*.log
