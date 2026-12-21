@@ -85,23 +85,15 @@ export default {
         }
       );
 
-      if (!response.ok) {
-        return json({ detail: "Unable to get an AI response. Please try again." }, 502);
-      }
+     if (!response.ok) {
+  const errorText = await response.text();
 
-      const result = await response.json();
-      const reply = result?.candidates?.[0]?.content?.parts
-        ?.map(part => part.text || "")
-        .join("")
-        .trim();
+  console.error("Gemini API error:", response.status, errorText);
 
-      if (!reply) {
-        return json({ detail: "The AI did not return a response." }, 502);
-      }
-
-      return json({ reply, model: "gemini" });
-    } catch {
-      return json({ detail: "Unable to connect to the AI service." }, 502);
-    }
-  }
+  return json({
+    detail: "Gemini API request failed.",
+    upstream_status: response.status,
+    upstream_error: errorText.slice(0, 1000)
+  }, 502);
+}
 };
