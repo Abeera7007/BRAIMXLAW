@@ -31,3 +31,5 @@ BRAIMXLAW_AI/protection_safety/source_documents/
 # Python crash logs
 hs_err_pid*.log
 replay_pid*.log
+
+cloudflare-worker/node_modules/
