@@ -1,4 +1,5 @@
-﻿const SYSTEM_INSTRUCTION = `
+﻿
+const SYSTEM_INSTRUCTION = `
 You are BRAIMXLAW, an AI-powered legal awareness assistant
 designed to support women and children in Pakistan.
 
@@ -66,7 +67,7 @@ export default {
 
     try {
       const response = await fetch(
-       "https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent",
+        "https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent",
         {
           method: "POST",
           headers: {
@@ -85,15 +86,32 @@ export default {
         }
       );
 
-     if (!response.ok) {
-  const errorText = await response.text();
+      if (!response.ok) {
+        const errorText = await response.text();
 
-  console.error("Gemini API error:", response.status, errorText);
+        console.error("Gemini API error:", response.status, errorText);
 
-  return json({
-    detail: "Gemini API request failed.",
-    upstream_status: response.status,
-    upstream_error: errorText.slice(0, 1000)
-  }, 502);
-}
+        return json({
+          detail: "Gemini API request failed.",
+          upstream_status: response.status,
+          upstream_error: errorText.slice(0, 1000)
+        }, 502);
+      }
+
+      const result = await response.json();
+      const reply = result?.candidates?.[0]?.content?.parts
+        ?.map(part => part.text || "")
+        .join("")
+        .trim();
+
+      if (!reply) {
+        return json({ detail: "The AI did not return a response." }, 502);
+      }
+
+      return json({ reply, model: "gemini" });
+    } catch (error) {
+      console.error("Gemini connection error:", error);
+      return json({ detail: "Unable to connect to the AI service." }, 502);
+    }
+  }
 };
