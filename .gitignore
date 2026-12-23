@@ -33,3 +33,6 @@ hs_err_pid*.log
 replay_pid*.log
 
 cloudflare-worker/node_modules/
+
+# Local Android test APKs
+*.apk
